@@ -98,11 +98,11 @@ The full walk-through, with the JavaScript and Python clients, is the
 
 | Repo | Platform |
 | --- | --- |
-| [mero-js](https://github.com/calimero-network/mero-js) | TypeScript: browser, Node and edge |
-| [mero-react](https://github.com/calimero-network/mero-react) | React hooks and provider over mero-js |
-| [calimero-client-py](https://github.com/calimero-network/calimero-client-py) | Python: automation, scripting, operations |
-| [swift-sdk](https://github.com/calimero-network/swift-sdk) | Swift: iOS and macOS |
-| [kotlin-sdk](https://github.com/calimero-network/kotlin-sdk) | Kotlin: Android |
+| [mero-js](https://github.com/calimero-network/core/sdks/clients/mero-js) | TypeScript: browser, Node and edge |
+| [mero-react](https://github.com/calimero-network/core/sdks/components/mero-react) | React hooks and provider over mero-js |
+| [calimero-client-py](https://github.com/calimero-network/core/sdks/clients/mero-py) | Python: automation, scripting, operations |
+| [swift-sdk](https://github.com/calimero-network/core/sdks/clients/mero-swift) | Swift: iOS and macOS |
+| [kotlin-sdk](https://github.com/calimero-network/core/sdks/clients/mero-kotlin) | Kotlin: Android |
 
 **Apps and tools**
 
