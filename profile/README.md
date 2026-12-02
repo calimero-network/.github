@@ -1,8 +1,7 @@
-<h1 align="center">Calimero</h1>
+<h1 align="center">Calimero Network</h1>
 
 <p align="center">
-  <b>Your app's whole backend, like Firebase. Except nobody can read your data, not even us.</b><br/>
-  <i>Auth, database, functions, realtime, storage and hosting in one deploy, running in verified confidential hardware.</i>
+  Calimero Network is a confidential computing platform. Apps run on attested Intel TDX hardware with customer-held keys and open-source code, so nobody operating the infrastructure, Calimero Network included, can read the data. This organization holds the open-source runtime, SDKs and clients.
 </p>
 
 <p align="center">
